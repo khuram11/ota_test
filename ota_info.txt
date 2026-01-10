@@ -1,0 +1,19 @@
+# OTA Firmware Information File
+# Device: Pleeda_OTA_Test_Device
+# Author: Khuram
+
+[FIRMWARE]
+version=1.0.2
+filename=fw_with_crc.bin
+size=46500
+crc=0xA3B2C1D0
+build_date=2026-01-10
+
+[DEVICE]
+device_type=pressure_receiver
+hardware_version=2.1
+min_firmware=1.0.0
+
+[UPDATE]
+mandatory=false
+release_notes=Fixed sensor calibration bug
